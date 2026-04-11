@@ -1,5 +1,8 @@
 <a rel="me" href="https://toot.community/@Atirut"></a>
 
+> [!IMPORTANT]
+> I'm currently trying to expand my presence to GitLab, so check out [my profile over there](https://gitlab.com/atirutw) also! I'm also actively considering moving or putting new projects on it, and if you have thoughts on this, please let me know!
+
 # Hi!
 My name's Atirut, but you may otherwise know me as Wattana.
 
@@ -13,13 +16,13 @@ My interests:
 - Low-level programming and OSDev.
 - Localisation (l10n).
 
-If you want to see my l10n works, one of the places you can find them would be [my DL profile](https://l10n.gnome.org/users/Atirut-W/).
+If you want to see my l10n works, one of the places you can find them would be [my DL profile](https://l10n.gnome.org/users/atirutw/).
 
 ## Skills
 - C++ (intermediate)
-- C# (ex-intermediate, now rusty)
-- GDScript (intermediate, somewhat rusty)
-- Lua (intermediate, somewhat rusty)
+- C# (intermediate)
+- GDScript (intermediate)
+- Lua (intermediate)
 - Python (intermediate)
 - Assembly
   - Z80 (intermediate)
